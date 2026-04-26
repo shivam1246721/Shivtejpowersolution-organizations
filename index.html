@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shivtej Power - Solar Experts in Balapur & Shegaon | Shivtej Power Solutions</title>
+    <meta name="description" content="Shivtej Power Solutions, also known as Shivtej Power, is Balapur’s #1 solar company. Premium solar systems for residential, commercial & agricultural projects in Akola. Call +91 9359667993.">
+    <link rel="canonical" href="https://shivtejpowersolutions.in/" />
+
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&fm=webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <style>
+        :root { --navy: #0B1C2C; --gold: #FFD700; --text: #f1f1f1; }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family: system-ui, -apple-system, sans-serif; background: var(--navy); color: var(--text); overflow-x: hidden; line-height: 1.5; }
+        
+        /* FIX: Ensure text doesn't cut off on mobile */
+        h1, h2, h3, p { overflow-wrap: break-word; word-wrap: break-word; hyphens: auto; }
+
+        header { position:fixed; top:0; width:100%; z-index:1000; padding:10px 5%; background:rgba(11,28,44,0.95); border-bottom:1px solid rgba(255,255,255,0.1); display:flex; justify-content:space-between; align-items:center; }
+        .logo-area { display:flex; align-items:center; gap:12px; }
+        .logo-img { height: 50px; width: auto; }
+        .brand { font-size: 1.2rem; font-weight: 800; text-transform: uppercase; color: white; letter-spacing: 1px; }
+        
+        .nav { display:flex; gap:1.5rem; }
+        .nav a { color:white; font-weight:600; text-decoration:none; font-size:0.9rem; }
+
+        .hero { min-height:100svh; padding: 120px 20px 60px 20px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background: linear-gradient(rgba(11,28,44,0.7), rgba(11,28,44,0.7)), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&fm=webp'); background-size:cover; background-position:center; }
+        .hero h1 { font-size: clamp(2rem, 8vw, 4rem); margin-bottom: 1rem; }
+        .btn { background:var(--gold); color:var(--navy); padding:1rem 2rem; border-radius:4px; font-weight:800; text-decoration:none; display:inline-block; margin-top: 1rem; }
+
+        .sect { padding:5rem 5%; }
+        .title-box { text-align:center; margin-bottom:3rem; }
+        .title-box h2 { font-size:2rem; border-bottom:3px solid var(--gold); display:inline-block; }
+
+        .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:2rem; }
+        .card { background:white; padding:2rem; border-radius:8px; color:#333; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+
+        /* Admin UI Styles */
+        .editing-mode .cloud-editable { outline: 1px dashed #FFD700; cursor: text; }
+        #admin { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:9999; padding:20px; overflow-y:auto; }
+        .admin-box { background:#222; padding:20px; border-radius:8px; margin-bottom:15px; border:1px solid #444; max-width:600px; margin-left:auto; margin-right:auto; }
+        .tool-btn { padding:12px; margin:5px 0; border:none; border-radius:4px; font-weight:bold; cursor:pointer; width:100%; }
+        
+        #html-editor-modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:10000; flex-direction:column; padding:20px; }
+        #html-editor-textarea { flex:1; background:#111; color:#0f0; font-family:monospace; padding:15px; border:1px solid #444; resize:none; margin-bottom:15px; }
+
+        @media(max-width:768px) { .nav { display:none; } }
+    </style>
+</head>
+<body id="body">
+
+    <header>
+        <div class="logo-area">
+            <img src="/logo.webp" alt="Shivtej Power" class="logo-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3103/3103445.png'">
+            <div class="brand cloud-editable" id="txt_brand">SHIVTEJ <span style="color:#FFD700">POWER</span></div>
+        </div>
+        <nav class="nav">
+            <a href="#services">Expertise</a>
+            <a href="#projects">Work</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero html-block" id="sec_hero">
+            <h1 class="cloud-editable" id="hero_h1">Powering Tomorrow<br><span style="color:#FFD700">Infinite Energy</span></h1>
+            <p class="cloud-editable" id="hero_p">Balapur’s #1 solar company delivering premium Photovoltaic Systems.</p>
+            <a href="#contact" class="btn">Get Quote</a>
+        </section>
+
+        <section class="sect html-block" id="services">
+            <div class="title-box"><h2>Our Expertise</h2></div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Industrial</h3>
+                    <p>High-efficiency grid systems for Akola district factories.</p>
+                </div>
+                <div class="card">
+                    <h3>Residential</h3>
+                    <p>Rooftop setups for Balapur & Shegaon homes.</p>
+                </div>
+                <div class="card">
+                    <h3>Agricultural</h3>
+                    <p>Solar pumps and off-grid power for farmers.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align:center; padding:4rem 2rem; opacity:0.6;">
+        <p class="cloud-editable" id="ft_copy">&copy; 2026 Shivtej Power Solutions.</p>
+        <p onclick="openAdmin()" style="cursor:pointer; margin-top:15px; text-decoration:underline;">Admin Access 🔒</p>
+    </footer>
+
+    <div id="admin">
+        <div class="admin-box">
+            <h2 style="color:var(--gold); text-align:center;">Shivtej CMS Control</h2>
+            <p id="user-display" style="text-align:center; font-size:0.8rem; color:#0f0; margin-bottom:15px;"></p>
+            
+            <button class="tool-btn" style="background:#fff;" onclick="toggleEditMode()" id="edit-toggle-btn">START VISUAL EDITING</button>
+            <button class="tool-btn" style="background:#e67e22; color:#fff;" onclick="openWholePageEditor()">EDIT WHOLE PAGE HTML</button>
+            
+            <div style="margin:15px 0;">
+                <select id="section-select" style="width:100%; padding:10px; border-radius:4px; margin-bottom:5px;">
+                    <option value="sec_hero">Hero Section</option>
+                    <option value="services">Services Section</option>
+                    <option value="main-content">Full Main Content</option>
+                </select>
+                <button class="tool-btn" style="background:#17a2b8; color:#fff;" onclick="openSectionEditor()">EDIT SELECTED SECTION</button>
+            </div>
+
+            <button class="tool-btn" style="background:#28a745; color:#fff;" onclick="publishToFirebase()">PUBLISH ALL CHANGES</button>
+            <button class="tool-btn" style="background:#555; color:#fff;" onclick="closeAdmin()">MINIMIZE</button>
+            <button class="tool-btn" style="background:#dc3545; color:#fff; margin-top:20px;" onclick="handleLogout()">LOGOUT</button>
+        </div>
+    </div>
+
+    <div id="html-editor-modal">
+        <h2 id="editor-title" style="color:var(--gold); margin-bottom:10px;">HTML Editor</h2>
+        <textarea id="html-editor-textarea"></textarea>
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+            <button class="tool-btn" style="background:#28a745; color:#fff;" onclick="applyCodeChanges()">APPLY TO PREVIEW</button>
+            <button class="tool-btn" style="background:#555; color:#fff;" onclick="closeEditor()">CANCEL</button>
+        </div>
+    </div>
+
+    <script>
+        // --- FIREBASE CONFIG ---
+        function loadScripts(urls, callback) {
+            let loaded = 0;
+            urls.forEach(url => {
+                const s = document.createElement('script');
+                s.src = url;
+                s.onload = () => { if(++loaded === urls.length) callback(); };
+                document.head.appendChild(s);
+            });
+        }
+
+        const fbUrls = [
+            'https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js',
+            'https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js',
+            'https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js'
+        ];
+
+        loadScripts(fbUrls, () => {
+            const config = { 
+                apiKey: "AIzaSyCae9BpPEBEEIZVzfCiQVUZeTxBYCcO6H0", 
+                authDomain: "blind-glasses-location-1.firebaseapp.com", 
+                projectId: "blind-glasses-location-1" 
+            };
+            firebase.initializeApp(config);
+            window.db = firebase.firestore();
+            window.docRef = db.collection('site_content').doc('final_v1');
+
+            // Load saved content
+            docRef.onSnapshot(doc => {
+                if(doc.exists && !isEditing) {
+                    const data = doc.data();
+                    if(data.html) Object.keys(data.html).forEach(id => {
+                        const el = document.getElementById(id);
+                        if(el) el.innerHTML = data.html[id];
+                    });
+                }
+            });
+        });
+
+        // --- ADMIN & AUTH LOGIC ---
+        async function openAdmin() {
+            if (firebase.auth().currentUser) {
+                showAdminPanel();
+                return;
+            }
+            const email = prompt("Email:", "admin@shivtejpowersolutions.in");
+            const pass = prompt("Password:");
+            if(email && pass) {
+                try {
+                    await firebase.auth().signInWithEmailAndPassword(email, pass);
+                    showAdminPanel();
+                } catch(e) { alert("Login failed: " + e.message); }
+            }
+        }
+
+        function showAdminPanel() {
+            document.getElementById('admin').style.display = 'block';
+            document.getElementById('user-display').innerText = "Active: " + firebase.auth().currentUser.email;
+        }
+
+        function closeAdmin() { document.getElementById('admin').style.display = 'none'; }
+        function handleLogout() { firebase.auth().signOut().then(() => location.reload()); }
+
+        // --- EDITING LOGIC ---
+        let isEditing = false;
+        let activeEditorTarget = "";
+
+        function toggleEditMode() {
+            isEditing = !isEditing;
+            document.body.classList.toggle('editing-mode', isEditing);
+            document.querySelectorAll('.cloud-editable').forEach(el => el.contentEditable = isEditing);
+            document.getElementById('edit-toggle-btn').innerText = isEditing ? "STOP VISUAL EDITING" : "START VISUAL EDITING";
+            if(!isEditing) closeAdmin();
+        }
+
+        function openWholePageEditor() {
+            activeEditorTarget = "main-content";
+            document.getElementById('editor-title').innerText = "Full Page Content Editor";
+            document.getElementById('html-editor-textarea').value = document.getElementById('main-content').innerHTML.trim();
+            document.getElementById('html-editor-modal').style.display = 'flex';
+        }
+
+        function openSectionEditor() {
+            const id = document.getElementById('section-select').value;
+            activeEditorTarget = id;
+            document.getElementById('editor-title').innerText = "Editing: " + id;
+            document.getElementById('html-editor-textarea').value = document.getElementById(id).innerHTML.trim();
+            document.getElementById('html-editor-modal').style.display = 'flex';
+        }
+
+        function closeEditor() { document.getElementById('html-editor-modal').style.display = 'none'; }
+
+        function applyCodeChanges() {
+            const newCode = document.getElementById('html-editor-textarea').value;
+            document.getElementById(activeEditorTarget).innerHTML = newCode;
+            closeEditor();
+            alert("Preview updated! Don't forget to PUBLISH to save permanently.");
+        }
+
+        // --- SAVE TO DATABASE ---
+        function publishToFirebase() {
+            if(!firebase.auth().currentUser) return alert("Please login.");
+            
+            const btn = document.querySelector('button[onclick="publishToFirebase()"]');
+            btn.innerText = "PUBLISHING...";
+
+            const htmlMap = {};
+            // Save major blocks to preserve structure
+            document.querySelectorAll('.html-block').forEach(el => htmlMap[el.id] = el.innerHTML);
+            // Also save individual editable text fields
+            document.querySelectorAll('.cloud-editable').forEach(el => htmlMap[el.id] = el.innerHTML);
+
+            docRef.set({
+                html: htmlMap,
+                lastUpdated: new Date().toISOString(),
+                author: firebase.auth().currentUser.email
+            }, { merge: true }).then(() => {
+                alert("Site Successfully Updated!");
+                btn.innerText = "PUBLISH ALL CHANGES";
+                toggleEditMode();
+            }).catch(e => alert("Error: " + e.message));
+        }
+    </script>
+</body>
+</html>
